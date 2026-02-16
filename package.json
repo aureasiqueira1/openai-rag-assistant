@@ -9,12 +9,12 @@
     "lint": "eslint"
   },
   "dependencies": {
-    "@langchain/core": "^1.0.2",
+    "@langchain/core": "^1.1.19",
     "@langchain/mongodb": "^1.0.0",
     "@langchain/openai": "^1.0.0",
     "@langchain/textsplitters": "^1.0.0",
     "dotenv": "^17.2.3",
-    "langchain": "^1.0.2",
+    "langchain": "^1.2.18",
     "mongodb": "^6.20.0",
     "mongoose": "^8.19.2",
     "next": "16.0.1",
